@@ -18,5 +18,4 @@
 * A user can check their friends' page, which shows tabs that themselves show any friend requests you may have, any friend requests that are pending, and a list of all your friends, which can be individually clicked to check out their page.
 * A user is able to delete any friends they may have, and will no longer be able to post questions to them or have questions posted to them.
 ## 7. Open-Boards page [Bonus]
-* A user can join any Open-Boards, and be able to post anything relating to the topic of the Open-Board
-* A user can also leave any Board they join
+* A user can join any Open-Boards, and be able to post anything relating to the topic of the Open-Board and can also leave any Board they join
