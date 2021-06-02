@@ -19,7 +19,30 @@
 `DELETE /api/auth/`
 * Logs out a user
 
+### Friends
+`GET /api/friends`
+* Returns all the friends from a user
+`POST /api/friends`
+* Adds a new friend to the user's friends list
+`GET /api/friends/:id`
+* Returns specific friend
+`DELETE /api/friends/:id`
+* Deletes specific friend
+
 ### Posts 
+`GET /api/posts`
+* Returns all the posts from a user
+`POST /api/posts`
+* Creates a post 
+`GET /api/posts/:id`
+* Returns a specific post
+`PUT /api/posts/:id`
+* Edits the information on a specific post
+`DELETE /api/posts/:id`
+* Deletes specific post 
+
+### Answer 
+
 
 
 
