@@ -11,8 +11,14 @@
 ### Friends Page
 * Friends Page goes here
 
+### MyPosts Page
+* Myposts page goes here
+
+### Answer Page
+* Answer page goes here
+
 ### Personal Page [Bonus]
-* Pesonal Page goes here
+* Personal Page goes here
 
 ## Front End Routes
 
