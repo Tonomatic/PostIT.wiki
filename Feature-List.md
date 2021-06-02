@@ -8,14 +8,12 @@
 ## 3. Splash 
 * Landing page shows a signup/sign-in page.
 * Once logged in, the user will be directed to their home page.
-## 4. Home Page
-* The home page will be a feed that includes all Posted Notes (questions) any of your friends may have sent you. 
-* A user can choose to answer them, delete them, or simply ignore them. 
-## 5. Personal Page
-* A user can customize their personal page, and set their priority/currently working on to whatever they want. So if you're working on programming, you'd set that. If the user's a college student and working on math, you can set math as your priority. This will allow friends more information on whether to ask you a question relating to what you're working on.
-* A user can also set their personal post-it for the top of the page, which allows any other user/friend to see and perhaps answer it while visiting their page.
-## 6. Friends page
-* A user can check their friends' page, which shows tabs that themselves show any friend requests you may have, any friend requests that are pending, and a list of all your friends, which can be individually clicked to check out their page.
-* A user is able to delete any friends they may have, and will no longer be able to post questions to them or have questions posted to them.
-## 7. Open-Boards page [Bonus]
-* A user can join any Open-Boards, and be able to post anything relating to the topic of the Open-Board and can also leave any Board they join
+## 4. Question posts 
+* Logged in users create posted questions to all their friends
+* Logged in users can edit/delete their question posts
+* [Bonus] Logged in users can respond to a response, meaning a follow-up question to someone's answer.
+## 5. Answers to posts 
+* Logged in users can post an answer to a specific question on their feed, and if the question is still not taken down, can also edit the answer
+* Logged in users can also delete question posts from their feed
+## 6. Bonus Features
+* Logged in users can join "Open-Boards" where depending on the topic, users can make posts
