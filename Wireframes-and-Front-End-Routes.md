@@ -9,7 +9,7 @@
 * Home Page goes here
 
 ### Friends Page
-*Friends Page goes here
+* Friends Page goes here
 
 ### Personal Page [Bonus]
 * Pesonal Page goes here
