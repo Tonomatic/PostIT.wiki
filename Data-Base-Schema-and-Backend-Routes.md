@@ -7,16 +7,18 @@
 
 ### Users
 `GET /api/users/`
-
 * Returns the information for all users
+
 `GET /api/users/:id`
 * Returns the information for one user
 
 ### Sessions
 `GET /api/auth/`
 * Returns the information for the logged in user
+
 `POST /api/auth/signup`
 * Logs in a user
+
 `DELETE /api/auth/`
 * Logs out a user
 
@@ -33,20 +35,26 @@
 ### Posts 
 `GET /api/posts`
 * Returns all the posts from a user
+
 `POST /api/posts`
 * Creates a post 
+
 `GET /api/posts/:id`
 * Returns a specific post
+
 `PUT /api/posts/:id`
 * Edits the information on a specific post
+
 `DELETE /api/posts/:id`
 * Deletes specific post 
 
 ### Answer 
 `POST /api/answer/:PostId`
 * Creates an answer for a specific post
+
 `DELETE /api/answer/:PostId`
 * Deletes an answer from a specific post
+
 `GET /api/posts/:id/answers`
 * Returns all the answers from a specific post
 
