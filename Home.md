@@ -2,4 +2,4 @@ Welcome to the PostIT wiki!
 
 ## [Feature List](https://github.com/Tonomatic/PostIT/wiki/Feature-List)
 ## [Data-Base and BackEnd Routes](https://github.com/Tonomatic/PostIT/wiki/Data-Base-Schema-and-Backend-Routes)
-## [Wireframes and Front End Routes](
+## [Wireframes and Front End Routes](https://github.com/Tonomatic/PostIT/wiki/Wireframes-and-Front-End-Routes)
