@@ -4,11 +4,28 @@
 *SChema goes here
 
 ## Backend Routes
+
 ### Users
-`Get /api/users/`
+`GET /api/users/`
 * Returns the information for all users
-* `Get /api/users/:id`
+* `GET /api/users/:id`
 * Returns the information for one user
 
 ### Sessions
+`GET /api/auth/`
+* Returns the information for the logged in user
+`POST /api/auth/signup`
+* Logs in a user
+`DELETE /api/auth/`
+* Logs out a user
+
+### Posts 
+
+
+
+
+
+
+
+
 
