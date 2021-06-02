@@ -35,7 +35,7 @@
 ### Answers Page
 `GET /answers`
 * Queries all the answers made to a user
-*[Possible refactor to make an individual posts page, with their answers]
+* [Possible refactor to make an individual posts page, with their answers]
 
 ### Personal Page [Bonus]
 `Get /user/:id/personal`
