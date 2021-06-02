@@ -1,7 +1,7 @@
 # Database Schema and Backend Routes
 
 ## Database Schema 
-![Schema](file:///C:/Users/gamer/Downloads/Gulp.pdf)
+![Schema](<iframe width="560" height="315" src='https://dbdiagram.io/embed/6083489ab29a09603d11e7f9'> </iframe>)
 
 ## Backend Routes
 
