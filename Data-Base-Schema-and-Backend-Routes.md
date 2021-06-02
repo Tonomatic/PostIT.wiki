@@ -4,5 +4,7 @@
 *SChema goes here
 
 ## Backend Routes
-`Get Route`
+### Users
+`Get /api/users/`
+* Returns the information for all users
 
