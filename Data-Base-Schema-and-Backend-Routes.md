@@ -1,7 +1,7 @@
 # Database Schema and Backend Routes
 
 ## Database Schema 
-![Schema](./assets/1.PNG)
+![Schema](assets/1.PNG)
 
 ## Backend Routes
 
