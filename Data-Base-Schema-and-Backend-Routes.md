@@ -1,7 +1,7 @@
 # Database Schema and Backend Routes
 
 ## Database Schema 
-![Schema](https://Users/gamer/OneDrive/Pictures/Screenshots/1.PNG)
+![Schema]("C:\Users\gamer\OneDrive\Pictures\Screenshots\12.JPG")
 
 ## Backend Routes
 
