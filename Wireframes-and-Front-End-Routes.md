@@ -3,7 +3,7 @@
 ## Wireframes 
 
 ### Splash Page:
-* Page goes here
+![Splash Page](assets/splash_PostIt.JPG)
 
 ### Home Page
 * Home Page goes here
