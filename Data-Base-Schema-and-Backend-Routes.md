@@ -42,8 +42,12 @@
 * Deletes specific post 
 
 ### Answer 
-
-
+`POST /api/answer/:PostId`
+* Creates an answer for a specific post
+`DELETE /api/answer/:PostId`
+* Deletes an answer from a specific post
+`GET /api/posts/:id/answers`
+* Returns all the answers from a specific post
 
 
 
