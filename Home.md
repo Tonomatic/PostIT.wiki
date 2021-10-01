@@ -1,4 +1,4 @@
-Welcome to the PostIT wiki!
+# Welcome to the PostIT wiki!
 
 ## [MVP Feature List](https://github.com/Tonomatic/PostIT/wiki/MVP-Feature-List)
 ## [Data-Base and BackEnd Routes](https://github.com/Tonomatic/PostIT/wiki/Data-Base-Schema-and-Backend-Routes)
